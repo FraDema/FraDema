@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Franco De Mattei
 
-Sistemi, script e corsi:Arduino e ESP8266, Python, Linux, PHP/MySQL e Front-End.
+Sistemi, script e corsi: Arduino e ESP8266, Python, Linux, PHP/MySQL e Front-End.
 
 ## 📦 I miei repository
 
